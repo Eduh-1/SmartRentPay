@@ -213,55 +213,7 @@ npx expo start
 
 ---
 
-# 📸 Screenshots
 
-## Login
-
-```
-Add screenshot here
-```
-
----
-
-## Tenant Dashboard
-
-```
-Add screenshot here
-```
-
----
-
-## Property Details
-
-```
-Add screenshot here
-```
-
----
-
-## Rent Payment
-
-```
-Add screenshot here
-```
-
----
-
-## Maintenance Requests
-
-```
-Add screenshot here
-```
-
----
-
-## Landlord Dashboard
-
-```
-Add screenshot here
-```
-
----
 
 # 🔒 Security
 
