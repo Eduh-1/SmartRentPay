@@ -1,0 +1,17 @@
+# React Native
+frontend/.expo/
+frontend/SmartRentPayNew/node_modules/
+frontend/SmartRentPayNew/.expo/
+# Django
+project/rent/staticfiles/
+project/rent/media/
+
+# Python
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+venv/
+
+# VS Code
+.vscode/
